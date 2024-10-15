@@ -38,7 +38,7 @@ Geen ARIA-labels of aria-labelledby:
 Er zijn geen aria-label of aria-labelledby attributen gebruikt, deze attributen geven elementen zonder duidelijke inhoud een beschrijvende naam.
 
 Overmatig gebruik van div elementen:
-De hele website is opgebouwd uit <div>-elementen, zelfs voor belangrijke onderdelen zoals headers, buttons, navigatie, etc. Dit is niet semantisch correct en maakt de website moeilijker te navigeren voor mensen met een beperking.
+De hele website is opgebouwd uit div elementen, zelfs voor belangrijke onderdelen zoals headers, buttons, navigatie, etc. Dit is niet semantisch correct en maakt de website moeilijker te navigeren voor mensen met een beperking.
 
 alt-attributen bij afbeeldingen:
 In de alt attributen hebben staat een heele zin geschreven, niet iets dat kort ben krachtig is.
