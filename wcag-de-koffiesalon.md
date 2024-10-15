@@ -3,7 +3,7 @@ Positieve punten:
 - Goede volgorde van heading-elementen:
 De headings (zoals h1, h2, etc.) zijn in de juiste volgorde geplaatst, dit zorgt ervoor dat screen readers makkelijk door de tekxt heen kunnen.
 - Afbeeldingen hebben een alt-attribuut: Dit betekent dat er tekst wordt ingeladen als er iets mis is met de foto.
-- is is geen element met tab index die groter is dan 0, dit maakt het makkelijker voor mensen met een beperking om door de pagina nheen te gaan.
+- Er is geen element met tab index die groter is dan 0, dit maakt het makkelijker voor mensen met een screen reader om door de pagina heen te gaan.
 
 Verbeterpunten:
 - Laag contrast op bepaalde teksten:
