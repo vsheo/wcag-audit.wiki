@@ -49,4 +49,5 @@ Er zijn vier links naar Instagram naast elkaar, maar ze zijn pas zichtbaar als j
 Screen reader werkt niet optimaal:
 De screen reader leest alle tekst op de pagina sequentieel, zelfs de minder belangrijke teksten. Dit kan verbeterd worden door de HTML sematisch te maken en. Daarnaast leest de screen reader de pagina in het Engels, terwijl de content in het Nederlands is. Dit komt doordat het lang-attribuut ontbreekt.
 
+## conclusie
 Deze website is niet toegankelijk voor gebruikers met een screenreader. Het is een kleine, één-pagina website, navigeren zonder ARIA-labels en semantische HTML kan lastig zijn. Maar het is wel mogelijk om belangrijke informatie uit de website te halen, zoals locaties en contact informatie.
