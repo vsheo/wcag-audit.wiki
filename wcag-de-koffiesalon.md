@@ -1,52 +1,50 @@
-Lighthouse test
+# Lighthouse Test 
+Positieve punten:
+- Goede volgorde van heading-elementen:
+De headings (zoals h1, h2, etc.) zijn in de juiste volgorde geplaatst, dit zorgt ervoor dat screen readers makkelijk door de tekxt heen kunnen.
+- Afbeeldingen hebben een alt-attribuut: Dit betekent dat er tekst wordt ingeladen als er iets mis is met de foto.
+- is is geen element met tab index die groter is dan 0, dit maakt het makkelijker voor mensen met een beperking om door de pagina nheen te gaan.
 
-plus punten
-- goede heading element order
-- img hebben alt atribute
-
-min punten
-- weinig contrast op bepaalde tekst
-  - de kleur om het stuk tekst heen kan een background color worden die wat donkerder is.
-- html element heeft geen lang attribute
-  - deze kan makkelijk opgelost worden door een lang attribute in de html element toe te voegen.
-- op de logo is het niet duidelijk dat het een link is (reden geen tekst in de a tag, wel img)
-  - de logo op deze site is een link, maar heeft geen text erin alleen een im. De link is naar de index pagina. sinds het een one page website is, is dit niet nodig. de a tag kan dus weg en dat is er alleen een img tag daar.
-
-
-Handmatige tests
-plus punten
-- de links en buttons hebben
-
-de tab index werkt over het algemeen goed,er is wel 1 plek waar het door imahes gaat. als oo deze images geklikt worden dan vergroten. ik denk niet dat dat handig is voor iemand die een screen reader gebruikt
-
-de page heeft geen http-equiv="refresh", als dit er wel was dan zou het lastig zijn voor screen readers, want die moeten dan na elke refresh vanaf het begin weer beginnen met lezen.
+Verbeterpunten:
+- Laag contrast op bepaalde teksten:
+Sommige teksten hebben onvoldoende contrast, waardoor ze moeilijk te lezen zijn. Dit kan worden verbeterd door de achtergrondkleur iets donkerder te maken.
+- HTML-element mist het lang-attribuut:
+Het <html>-element heeft geen lang-attribuut. Dit kan makkelijk opgelost worden door het attribuut toe te voegen.
+- Logo-link is niet duidelijk als link:
+Het logo is een link, maar bevat geen tekst binnen de <a>-tag (alleen een afbeelding). Omdat de link alleen naar de hoofdpagina leidt op een one-page website, is de link mogelijk overbodig. De <a>-tag kan verwijderd worden en alleen de <img> kan blijven staan.
 
 
+# Handmatige Tests
+Positieve punten:
 
-min punten
-- de website maakt bijna geen gebruik van aria labels
-er is maar 1 gebruikt dat is aria-current="page".
-als de screen reader een bijvoorbeeld een nav aan het lezen is, dan laat aria-current de screen reader weten op welke pagina de grbuiker nu is.
+- Geen automatische pagina-refresh:
+De pagina gebruikt geen http-equiv="refresh", wat belangrijk is omdat automatische refreshes problematisch zijn voor schermlezers. Die zouden na elke refresh opnieuw moeten beginnen met het lezen van de pagina.
 
-geen aria meter
+Verbeterpunten:
 
-geen aria progressbar
-bijna helemaal geen aria role elementen zoals
-meter, progressbar, treeitem, tooltip
-aria role wordt alleen op 2 plekken gebruikt:
-- role="banner"
-- role="navigation"
+Weinig gebruik van ARIA-labels:
+De website maakt nauwelijks gebruik van ARIA-attributen die essentieel zijn voor de toegankelijkheid. Er is slechts één ARIA-attribuut gebruikt: aria-current="page". Deze kan in een nav gebruikt worden om de screen reader te laten zien op welke pagina de gebruiker zich bevindt.
 
-de website maakt ook geen gebruikmt van aria label of arialabeledby
+Ontbrekende ARIA-role-elementen:
+Er zijn nauwelijks ARIA-roles gebruikt zoals meter, progressbar, of treeitem, die screen readers meer context zouden geven. De roles die wel gebruikt worden:
+  - role="banner" wordt gebruikt om de header van een pagina aan te geven.
+  - role="navigation" wordt gebruikt om een nav aan te geven
+  - role="button" deze laat screen reader zien dat het element een button is die geklickt kan worden
+  - role="dialog" deze helpt screenreaders navigeren binnen een stuk tekst.
 
-de hele website is gemaakt met div'jes. in de class name wordt aangegeven wat een header, button of nav is.
+Geen ARIA-labels of aria-labelledby:
+Er zijn geen aria-label of aria-labelledby attributen gebruikt, deze attributen geven elementen zonder duidelijke inhoud een beschrijvende naam.
 
-html element heeft geen lang
+Overmatig gebruik van <div>-elementen:
+De hele website is opgebouwd uit <div>-elementen, zelfs voor belangrijke onderdelen zoals headers, buttons, navigatie, etc. Dit is niet semantisch correct en maakt de website moeilijker te navigeren voor mensen met een beperking.
 
-de img element wordt wel gebruikt maar ze hebben allemaal een leege alt attribute
+alt-attributen bij afbeeldingen:
+In de alt attributen hebben staat een heele zin geschreven, niet iets dat kort ben krachtig is.
 
-er zijn 4 aparte links daar de instagram account, deze zijn naast elkaar, maar totdat je erop hover of klinkt is het niet duidelijk dat het een link is.
+Onduidelijke links naar Instagram:
+Er zijn vier links naar Instagram naast elkaar, maar ze zijn pas zichtbaar als je eroverheen hovert of erop klikt.
 
+Screen reader werkt niet optimaal:
+De screen reader leest alle tekst op de pagina sequentieel, zelfs de minder belangrijke teksten. Dit kan verbeterd worden door de HTML sematisch te maken en. Daarnaast leest de screen reader de pagina in het Engels, terwijl de content in het Nederlands is. Dit komt doordat het lang-attribuut ontbreekt.
 
-de screen reader werkt heel slecht. het gaat 1 voor 1 door alle stukken tekst. ook als het niet belangrijk is.
-de screen reader leest in het engels, maar de website is in het nederlands geschreven
+Deze website is niet toegankelijk voor gebruikers met een screenreader. Het is een kleine, één-pagina website, navigeren zonder ARIA-labels en semantische HTML kan lastig zijn. Maar het is wel mogelijk om belangrijke informatie uit de website te halen, zoals locaties en contact informatie.
