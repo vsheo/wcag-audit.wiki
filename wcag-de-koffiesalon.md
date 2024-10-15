@@ -9,9 +9,9 @@ Verbeterpunten:
 - Laag contrast op bepaalde teksten:
 Sommige teksten hebben onvoldoende contrast, waardoor ze moeilijk te lezen zijn. Dit kan worden verbeterd door de achtergrondkleur iets donkerder te maken.
 - HTML-element mist het lang-attribuut:
-Het <html>-element heeft geen lang-attribuut. Dit kan makkelijk opgelost worden door het attribuut toe te voegen.
+Het html element heeft geen lang-attribuut. Dit kan makkelijk opgelost worden door het attribuut toe te voegen.
 - Logo-link is niet duidelijk als link:
-Het logo is een link, maar bevat geen tekst binnen de <a>-tag (alleen een afbeelding). Omdat de link alleen naar de hoofdpagina leidt op een one-page website, is de link mogelijk overbodig. De <a>-tag kan verwijderd worden en alleen de <img> kan blijven staan.
+Het logo is een link, maar bevat geen tekst binnen de a tag (alleen een afbeelding). Omdat de link alleen naar de hoofdpagina leidt op een one-page website, is de link mogelijk overbodig. De <a>-tag kan verwijderd worden en alleen de img kan blijven staan.
 
 
 # Handmatige Tests
@@ -35,7 +35,7 @@ Er zijn nauwelijks ARIA-roles gebruikt zoals meter, progressbar, of treeitem, di
 Geen ARIA-labels of aria-labelledby:
 Er zijn geen aria-label of aria-labelledby attributen gebruikt, deze attributen geven elementen zonder duidelijke inhoud een beschrijvende naam.
 
-Overmatig gebruik van <div>-elementen:
+Overmatig gebruik van div elementen:
 De hele website is opgebouwd uit <div>-elementen, zelfs voor belangrijke onderdelen zoals headers, buttons, navigatie, etc. Dit is niet semantisch correct en maakt de website moeilijker te navigeren voor mensen met een beperking.
 
 alt-attributen bij afbeeldingen:
