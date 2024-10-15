@@ -48,3 +48,5 @@ de img element wordt wel gebruikt maar ze hebben allemaal een leege alt attribut
 er zijn 4 aparte links daar de instagram account, deze zijn naast elkaar, maar totdat je erop hover of klinkt is het niet duidelijk dat het een link is.
 
 
+de screen reader werkt heel slecht. het gaat 1 voor 1 door alle stukken tekst. ook als het niet belangrijk is.
+de screen reader leest in het engels, maar de website is in het nederlands geschreven
