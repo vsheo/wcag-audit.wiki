@@ -1,4 +1,6 @@
-# Lighthouse Test 
+# Lighthouse Test
+![wcag_lighthouse](https://github.com/user-attachments/assets/9471396b-2310-4aac-924f-70d22dfea367)
+
 Positieve punten:
 - Goede volgorde van heading-elementen:
 De headings (zoals h1, h2, etc.) zijn in de juiste volgorde geplaatst, dit zorgt ervoor dat screen readers makkelijk door de tekxt heen kunnen.
